@@ -1,0 +1,254 @@
+{
+  "sessionId": "session_1759983025887_v0a20awwu",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "google",
+        "url": "https://www.novanthealth.org/pf/providers/1184897134/siddharth-sura",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:11:37.369Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/p/CvFV5EQu_K3/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:11:37.369Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.doximity.com/pub/siddharth-sura-md",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:11:37.369Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://connect.medicalnewstoday.com/provider/dr-siddharth-sura-1184897134",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:11:37.369Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://care.healthline.com/find-care/provider/dr-siddharth-sura-1184897134",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:11:37.369Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.charlottegastro.com/introducing-our-newest-physician-siddharth-sura-md-mph/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:11:37.369Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.healthgrades.com/find-a-doctor/north-carolina/best-doctors-for-gastroesophageal-reflux-disease-gerd-in-charlotte",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:11:37.369Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://health.usnews.com/doctors/larry-pennington-22664",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:11:37.369Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Charlotte, NC",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "Charlotte Gastroenterology & Hepatology",
+      "currentRole": "Gastroenterologist",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [],
+    "timeline": [
+      {
+        "title": "Undergraduate Studies",
+        "date": "Unknown",
+        "description": "Dr. Sura began his higher education at the University of North Carolina at Chapel Hill. Specific dates are unknown, but it preceded his medical degree.",
+        "category": "education",
+        "source": "google"
+      },
+      {
+        "title": "Medical School",
+        "date": "Unknown",
+        "description": "Dr. Sura continued his education at the University of North Carolina at Chapel Hill for medical school, further building his foundation for a career in medicine. Specific dates unknown.",
+        "category": "education",
+        "source": "google"
+      },
+      {
+        "title": "Master of Public Health",
+        "date": "Unknown",
+        "description": "Dr. Sura pursued his interest in health policy by completing a Master of Public Health degree from John Hopkins, reflecting a dedication to the broader context of healthcare beyond clinical practice.",
+        "category": "education",
+        "source": "google"
+      },
+      {
+        "title": "Fellowship at Emory University",
+        "date": "Unknown",
+        "description": "After receiving his medical and public health degrees, Dr. Sura pursued a fellowship at Emory University, specializing in Gastroenterology.",
+        "category": "education",
+        "source": "google"
+      },
+      {
+        "title": "Approximate start of medical practice",
+        "date": "2006",
+        "description": "Based on the provided data, it is estimated that Dr. Sura started his medical practice around 2006, marking the beginning of his professional career as a physician. This is calculated from the 17 years of experience reported in 2023.",
+        "category": "career",
+        "source": "google"
+      },
+      {
+        "title": "Practice at 2015 Randolph Rd Ste 208 Charlotte, NC",
+        "date": "2015",
+        "description": "Dr. Sura was practicing gastroenterology at the location, 2015 Randolph Rd Ste 208 in Charlotte, NC. This indicates a specific location and timeframe associated with his medical practice.",
+        "category": "career",
+        "source": "google"
+      },
+      {
+        "title": "Recognized as an NC Top Doc",
+        "date": "2020",
+        "description": "Dr. Sura received the honor of being named an NC Top Doc in 2020, acknowledging his excellence and quality of care in the field of gastroenterology within North Carolina.",
+        "category": "award",
+        "source": "google"
+      },
+      {
+        "title": "Recognized as an NC Top Doc",
+        "date": "2021",
+        "description": "Dr. Sura was once again recognized as an NC Top Doc in 2021, affirming his consistent high standards and contributions to gastroenterological healthcare within the state.",
+        "category": "award",
+        "source": "google"
+      },
+      {
+        "title": "Joined Charlotte Gastroenterology & Hepatology",
+        "date": "2021-05-13",
+        "description": "Dr. Siddharth Sura was added to the physician teams at Charlotte Gastroenterology & Hepatology (CGH), practicing in both Mooresville and Ballantyne locations. This marked an expansion of the CGH physician team and increased access to Dr. Sura's services.",
+        "category": "career",
+        "source": "google"
+      },
+      {
+        "title": "Located at Ballantyne office",
+        "date": "2023-07-24",
+        "description": "This confirms his presence and practice location at the Ballantyne office as of July 2023, indicating his ongoing association with Charlotte Gastroenterology & Hepatology at that specific branch.",
+        "category": "career",
+        "source": "instagram"
+      },
+      {
+        "title": "Board Certified in Gastroenterology",
+        "date": "Unknown",
+        "description": "Dr. Sura's board certification demonstrates his expertise and competence in the field of Gastroenterology, indicating that he has met the required standards of knowledge, skills, and experience.",
+        "category": "certification",
+        "source": "google"
+      },
+      {
+        "title": "Expertise in Advanced Biliary Endoscopy, Liver Disease, and Liver Transplant",
+        "date": "Unknown",
+        "description": "This highlight’s Dr. Sura's specialized skills and focus within gastroenterology, making him a valuable resource for patients requiring advanced procedures and treatments related to the liver and biliary system.",
+        "category": "career",
+        "source": "google"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T04:10:25.887Z",
+  "updatedAt": "2025-10-09T04:11:37.369Z"
+}

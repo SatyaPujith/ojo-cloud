@@ -1,0 +1,220 @@
+{
+  "sessionId": "session_1760022972865_iwpj25ykh",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steve_Jobs",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T15:16:53.876Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "San Francisco, California",
+      "education": [],
+      "languages": [],
+      "profileImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Steve_Jobs_Headshot_2010-CROP_%28cropped_2%29.jpg/330px-Steve_Jobs_Headshot_2010-CROP_%28cropped_2%29.jpg"
+    },
+    "professionalInfo": {
+      "company": "Apple Inc.",
+      "currentRole": "Businessman, Inventor, Investor",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [],
+    "timeline": [
+      {
+        "title": "Birth in San Francisco",
+        "date": "1955-02-24",
+        "description": "Steven Paul Jobs was born in San Francisco on February 24, 1955. He was later adopted shortly after birth. This event marks the beginning of his life and eventual influence on the technology world.",
+        "category": "birth",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Attended Reed College",
+        "date": "1972",
+        "description": "In 1972, Steve Jobs enrolled at Reed College, a liberal arts college in Portland, Oregon. Although his attendance was brief, this exposure to different ideas and perspectives likely influenced his later design sensibilities and innovative thinking. While there, he audited a calligraphy course, which he later credited with influencing the typography in the Macintosh.",
+        "category": "education",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Dropped Out of Reed College",
+        "date": "1972",
+        "description": "After only one semester, Jobs dropped out of Reed College in 1972. Citing the financial burden on his adoptive parents, he chose to discontinue his formal education. However, he continued to audit classes, including one on calligraphy, which he later said significantly influenced his design philosophy.",
+        "category": "education",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Travels to India",
+        "date": "1974",
+        "description": "In 1974, Jobs embarked on a spiritual journey to India. He sought enlightenment and studied Zen Buddhism, a period that profoundly impacted his worldview and design philosophy, emphasizing simplicity and minimalism.",
+        "category": "personal",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Co-founded Apple Inc.",
+        "date": "1976",
+        "description": "In 1976, Steve Jobs, Steve Wozniak, and Ronald Wayne co-founded Apple Computer Company (later Apple Inc.). Their initial goal was to develop and sell Wozniak's Apple I personal computer. This marked the beginning of Jobs's career as a prominent figure in the technology industry.",
+        "category": "career",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Release of the Apple II",
+        "date": "1977",
+        "description": "In 1977, Apple released the Apple II, one of the first highly successful mass-produced microcomputers. This product brought significant wealth and fame to Jobs and Wozniak, establishing Apple as a major player in the emerging personal computer market. The Apple II's success was crucial for Apple's early growth.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Saw the Commercial Potential of the Xerox Alto",
+        "date": "1979",
+        "description": "In 1979, Jobs visited Xerox PARC and saw the Xerox Alto, which had a mouse-driven graphical user interface (GUI). He immediately recognized the commercial potential of this technology. This encounter heavily influenced the development of Apple's own GUI-based computers.",
+        "category": "career",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Launched Apple Lisa",
+        "date": "1983",
+        "description": "In 1983, Apple launched the Apple Lisa, one of the first personal computers with a graphical user interface. Although it was largely unsuccessful due to its high price and limited software, the Lisa served as a stepping stone to the later success of the Macintosh. It showcased Apple's commitment to GUI technology.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Launched Macintosh",
+        "date": "1984",
+        "description": "In 1984, Apple launched the Macintosh, the first mass-produced computer with a GUI. It revolutionized the personal computing industry and helped popularize the use of graphical interfaces. The Macintosh was a significant achievement for Apple and Jobs, establishing them as pioneers in user-friendly computing.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Apple LaserWriter Launched",
+        "date": "1985",
+        "description": "In 1985, Apple launched the Apple LaserWriter, the first laser printer to feature vector graphics and PostScript. Along with applications like Aldus PageMaker, this launched the desktop publishing industry, giving users unprecedented control over print design. It broadened the Macintosh's appeal to creative professionals.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Departure from Apple",
+        "date": "1985",
+        "description": "In 1985, Jobs departed from Apple after a long power struggle with the company's board and then-CEO John Sculley. This marked a significant turning point in his career. The departure was fueled by disagreements over the company's direction and management.",
+        "category": "career",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Founded NeXT",
+        "date": "1985",
+        "description": "In 1985, after leaving Apple, Jobs founded NeXT Inc., a computer company focused on higher education and business markets. NeXT's computers were known for their advanced technology and object-oriented operating system, NeXTSTEP. Although NeXT never achieved mainstream success, its technology later became the foundation for macOS.",
+        "category": "career",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Acquired Pixar",
+        "date": "1986",
+        "description": "In 1986, Jobs bought the computer graphics division of Lucasfilm for $10 million, which he spun off as Pixar Animation Studios. This acquisition marked Jobs's entry into the animation industry. Under his leadership, Pixar revolutionized computer animation and produced groundbreaking films.",
+        "category": "business",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Pixar Releases Toy Story",
+        "date": "1995",
+        "description": "In 1995, Pixar released *Toy Story*, the first computer-animated feature film. The film's commercial and critical success cemented Pixar's reputation as a leading animation studio. This was a monumental moment not only for Pixar but for the entire film industry.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Returned to Apple as CEO",
+        "date": "1997",
+        "description": "In 1997, Jobs returned to Apple as interim CEO after Apple acquired NeXT. At the time, Apple was on the verge of bankruptcy. His return marked a turning point in Apple's history, leading to the company's resurgence and eventual dominance in the technology market.",
+        "category": "career",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Launched 'Think Different' Campaign",
+        "date": "1997",
+        "description": "In 1997, upon his return to Apple, Jobs spearheaded the 'Think Different' advertising campaign. This campaign revitalized Apple's brand and image, emphasizing creativity, innovation, and individuality. It was a key element in Apple's turnaround strategy.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Introduced the iMac",
+        "date": "1998",
+        "description": "In 1998, Apple introduced the iMac, a revolutionary all-in-one personal computer that helped revitalize the company. Its distinctive design and user-friendly interface appealed to a broad audience. The iMac's success demonstrated Jobs's ability to create innovative and aesthetically pleasing products.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Board Member at Gap Inc.",
+        "date": "1999-2002",
+        "description": "From 1999 to 2002, Jobs served as a board member at Gap Inc., a clothing and accessories retailer. This position reflects his broader influence in the business world beyond the technology sector. It is an example of outside engagements and contributions.",
+        "category": "career",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Launched the iPod",
+        "date": "2001",
+        "description": "In 2001, Apple launched the iPod, a revolutionary portable music player that transformed the music industry. Its sleek design, ease of use, and integration with the iTunes Store made it immensely popular. The iPod's success solidified Apple's position as a leader in consumer electronics.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Diagnosed with Pancreatic Neuroendocrine Tumor",
+        "date": "2003",
+        "description": "In 2003, Jobs was diagnosed with a pancreatic neuroendocrine tumor, a rare form of pancreatic cancer. Despite his diagnosis, he initially resisted conventional medical treatments. This event marked the beginning of his long battle with cancer.",
+        "category": "personal",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Launched the iPhone",
+        "date": "2007",
+        "description": "In 2007, Apple launched the iPhone, a revolutionary smartphone that redefined the mobile phone industry. Its innovative touchscreen interface and integrated applications transformed how people interacted with technology. The iPhone's success cemented Apple's position as a global leader in mobile devices.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Launched the iPad",
+        "date": "2010",
+        "description": "In 2010, Apple launched the iPad, a tablet computer that created a new category of mobile devices. Its large touchscreen and intuitive interface made it popular for entertainment, productivity, and education. The iPad further solidified Apple's reputation for innovation.",
+        "category": "project",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Resigned as Apple CEO",
+        "date": "2011-08-24",
+        "description": "On August 24, 2011, Jobs resigned as CEO of Apple, citing his declining health. He was replaced by Tim Cook, the company's COO. Despite stepping down as CEO, Jobs remained as chairman of Apple's board of directors.",
+        "category": "career",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Death from Respiratory Arrest",
+        "date": "2011-10-05",
+        "description": "On October 5, 2011, Jobs died at his home in Palo Alto, California, due to complications from pancreatic cancer, specifically tumor-related respiratory arrest. His death marked the end of an era in the technology industry. He was 56 years old.",
+        "category": "personal",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Posthumously Awarded Presidential Medal of Freedom",
+        "date": "2022",
+        "description": "In 2022, Jobs was posthumously awarded the Presidential Medal of Freedom, the highest civilian honor in the United States. This award recognized his contributions to the personal computer revolution and his impact on the technology, entertainment, and design industries. It acknowledges the profound impact he had on society.",
+        "category": "award",
+        "source": "wikipedia"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T15:16:12.865Z",
+  "updatedAt": "2025-10-09T15:16:53.881Z"
+}

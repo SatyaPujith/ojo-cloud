@@ -1,0 +1,76 @@
+{
+  "sessionId": "session_1759909848661_3ti6axhq4",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "search_results",
+        "url": "",
+        "credibility": {
+          "score": 0.8,
+          "factors": [
+            "ai_analysis",
+            "multi_source"
+          ],
+          "verificationStatus": "analyzed"
+        },
+        "lastUpdated": "2025-10-08T07:50:52.101Z",
+        "dataPoints": [
+          "comprehensive_analysis"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "name": "Surya Ganesh Yadala",
+      "location": "Hyderabad",
+      "profileImage": null
+    },
+    "professionalInfo": {
+      "currentRole": "Full-Stack Developer",
+      "company": "INSTITUTE OF AERONAUTICAL ENGINEERING"
+    },
+    "achievements": [
+      "2x International Hackathon Winner",
+      "AI & Automation Explorer"
+    ],
+    "timeline": [
+      {
+        "date": "2025-07-04",
+        "title": "Participated in RAISE YOUR HACK with Cartify",
+        "description": "Participated in the RAISE YOUR HACK event at lablab.ai, creating the AI app Cartify.",
+        "category": "project",
+        "source": "search_results"
+      },
+      {
+        "date": "2025-10-08",
+        "title": "Full-Stack Developer Specialization",
+        "description": "Specializes in building scalable web applications using Next.js and React.js.",
+        "category": "career",
+        "source": "search_results"
+      },
+      {
+        "date": "2025-10-08",
+        "title": "2x International Hackathon Winner",
+        "description": "Won two international hackathons, demonstrating strong problem-solving skills.",
+        "category": "achievement",
+        "source": "search_results"
+      },
+      {
+        "date": "2025-10-08",
+        "title": "Student at INSTITUTE OF AERONAUTICAL ENGINEERING",
+        "description": "Attended the INSTITUTE OF AERONAUTICAL ENGINEERING.",
+        "category": "education",
+        "source": "search_results"
+      },
+      {
+        "date": "2025-10-08",
+        "title": "Exploring AI & Automation",
+        "description": "Actively exploring AI & Automation technologies and applications.",
+        "category": "career",
+        "source": "search_results"
+      }
+    ]
+  },
+  "createdAt": "2025-10-08T07:50:48.662Z",
+  "updatedAt": "2025-10-08T07:50:52.101Z"
+}

@@ -1,0 +1,287 @@
+{
+  "sessionId": "session_1759982497970_ftf8opkp0",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "google",
+        "url": "https://www.facebook.com/100089358387824/photos/666125519709388/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.320Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.facebook.com/ParulUniversity/posts/turning-lines-of-code-into-a-global-victorywere-thrilled-to-share-that-team-kany/1066067272397936/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.320Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://lablab.ai/event/raise-your-hack/kanyarasi-propus-track/cartify",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.321Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "github",
+        "url": "https://github.com/teja-pola",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.321Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/p/DMjoXDDThe0/?hl=en",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.321Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/100089358387824/posts/the-best-that-png-produces-fresh-from-the-gardens-%EF%B8%8F/567960642859210/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.321Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://in.linkedin.com/in/dharmatejapola",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.321Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/100089358387824/posts/655242644131009/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.321Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "github",
+        "url": "https://github.com/teja-pola/teja-pola",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:03:03.321Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Papua New Guinea/India",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "Team Kanyarashi/Parul University",
+      "currentRole": "Engineering Student & Developer",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [
+      {
+        "title": "Winning Team at RAISE YOUR HACK",
+        "date": "2024-12-14",
+        "description": "Dharma Teja Pola, as a student from the Faculty of Engineering and Technology, was part of a winning team at RAISE YOUR HACK.",
+        "category": "achievement",
+        "source": "facebook"
+      },
+      {
+        "title": "Featured in PNG International Education Portal for Team Kanyarashi's victory",
+        "date": "2025-04-08",
+        "description": "Dharma Teja Pola was featured as a member of Team Kanyarashi on the PNG International Education Portal.",
+        "category": "achievement",
+        "source": "facebook"
+      },
+      {
+        "title": "Winning Position with Team Kanyarashi",
+        "date": "2025-07-24",
+        "description": "Dharma Teja Pola secured a winning position as part of Team Kanyarashi.",
+        "category": "achievement",
+        "source": "google"
+      },
+      {
+        "title": "Featured by Parul University for Global Victory",
+        "date": "2025-07-25",
+        "description": "Team Kanyarashi, featuring Dharma Teja Pola, was recognized for a global victory.",
+        "category": "achievement",
+        "source": "instagram"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "Winning Team at RAISE YOUR HACK",
+        "date": "2024-12-14",
+        "description": "Dharma Teja Pola, a student from the Faculty of Engineering and Technology, achieved recognition as part of one of the winning teams at the RAISE YOUR HACK event. This showcases his early engagement and success in competitive programming and hackathons, highlighting his problem-solving abilities and innovative spirit in developing new solutions.",
+        "category": "achievement",
+        "source": "facebook"
+      },
+      {
+        "title": "Featured in PNG International Education Portal for Team Kanyarashi's victory",
+        "date": "2025-04-08",
+        "description": "Dharma Teja Pola's participation in Team Kanyarashi, contributing to a global victory involving turning lines of code, earned him recognition on the PNG International Education Portal. This acknowledgment underscores his active involvement in the team's achievements and highlights his coding abilities.",
+        "category": "achievement",
+        "source": "facebook"
+      },
+      {
+        "title": "Student at Faculty of Engineering",
+        "date": "2025-04-21",
+        "description": "Dharma Teja Pola is a student at the Faculty of Engineering, as highlighted by PNG International on Facebook. This affirms his educational background and commitment to engineering studies. The platform promotes PNG students abroad.",
+        "category": "education",
+        "source": "facebook"
+      },
+      {
+        "title": "Participant in AI Hackathon",
+        "date": "2025-07-04",
+        "description": "Dharma Teja Pola participated in an AI hackathon, specifically the Agentic AI Hackathon with IBM watsonx Orchestrate. He worked on a project named Cartify. This shows his interests in AI and involvement in hackathons.",
+        "category": "project",
+        "source": "google"
+      },
+      {
+        "title": "Winning Position with Team Kanyarashi",
+        "date": "2025-07-24",
+        "description": "Dharma Teja Pola, a student from the Faculty of Engineering and Technology, secured a winning position with Team Kanyarashi. Parul University congratulated him. This victory underscores his contributions to the team and signifies the academic strength of the Faculty of Engineering and Technology.",
+        "category": "achievement",
+        "source": "google"
+      },
+      {
+        "title": "Featured by Parul University for Global Victory",
+        "date": "2025-07-25",
+        "description": "Parul University acknowledged the global victory of Team Kanyarashi, featuring Dharma Teja Pola. This acknowledgment emphasizes his academic capabilities and team-based achievements at Parul University.",
+        "category": "achievement",
+        "source": "instagram"
+      },
+      {
+        "title": "GitHub Profile",
+        "date": "Unknown",
+        "description": "Dharma Teja Pola has a GitHub profile (teja-pola) where he showcases his code and projects. It contains 26 repositories. This demonstrates his involvement in software development and his commitment to building and sharing his work with the development community.",
+        "category": "project",
+        "source": "github"
+      },
+      {
+        "title": "Designer & Developer",
+        "date": "Unknown",
+        "description": "Dharma Teja Pola identifies himself as a designer and developer on his GitHub profile. He states he is Dharma Teja. This signifies his professional interests and skills.",
+        "category": "career",
+        "source": "github"
+      },
+      {
+        "title": "WordPress Graphic Course",
+        "date": "Unknown",
+        "description": "Dharma Teja Pola lists Build a Full Website using WordPress graphic course on Linkedin. This signify his professional interests and skills.",
+        "category": "career",
+        "source": "linkedin"
+      },
+      {
+        "title": "GitHub Portfolio",
+        "date": "Unknown",
+        "description": "Dharma Teja Pola has a GitHub portfolio at https://github.com/teja-pola. This showcases his projects and code contributions to the public.",
+        "category": "project",
+        "source": "linkedin"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T04:01:37.970Z",
+  "updatedAt": "2025-10-09T04:03:03.321Z"
+}

@@ -1,0 +1,218 @@
+{
+  "sessionId": "session_1760022623347_z85qh8y1g",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "github",
+        "url": "https://github.com/surya4419",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:54:23.094Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://in.linkedin.com/in/surya-ganesh-yadala",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:54:23.094Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://lablab.ai/event/raise-your-hack/kanyarasi-propus-track/cartify",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:54:23.094Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://qloo-hackathon.devpost.com/project-gallery",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:54:23.094Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Hyderabad",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "Accord Project (Likely past or project affiliation based on LinkedIn snippet)",
+      "currentRole": "Full-Stack Developer",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [
+      {
+        "title": "Runner-Up in HackVision 2024",
+        "date": "2024",
+        "description": "Surya Ganesh Yadala was a runner-up in the HackVision 2024 hackathon.",
+        "category": "achievement",
+        "source": "github"
+      },
+      {
+        "title": "Winner of AeroHack 2025",
+        "date": "2025",
+        "description": "Surya Ganesh Yadala won AeroHack 2025.",
+        "category": "achievement",
+        "source": "github"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "Born and raised in Hyderabad",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "Based on his LinkedIn profile and GitHub presence, Surya Ganesh Yadala is based in Hyderabad. This indicates that he likely spent his formative years in this region and considers it his home.",
+        "category": "personal",
+        "source": "linkedin"
+      },
+      {
+        "title": "Exploring AI & Automation",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "His LinkedIn profile states his interest in exploring AI & Automation. This suggests a current focus and learning direction within the field of technology.",
+        "category": "career",
+        "source": "linkedin"
+      },
+      {
+        "title": "Full Stack Developer",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "Multiple sources, including his LinkedIn profile and GitHub bio, confirm his Full Stack Developer role. This specialization indicates competence in both front-end and back-end web development.",
+        "category": "career",
+        "source": "linkedin"
+      },
+      {
+        "title": "Affiliation with Accord Project",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "His LinkedIn profile mentions Accord Project. The exact nature and timeframe of this affiliation are not specified, but it suggests involvement in a related project or organization.",
+        "category": "career",
+        "source": "linkedin"
+      },
+      {
+        "title": "Studies at Institute of Aeronautical Engineering (JNTUH)",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "LinkedIn profile and GitHub profile mention the Institute of Aeronautical Engineering, JNTUH. This represents his formal educational background, indicating a focus on aeronautical studies alongside his development skills.",
+        "category": "education",
+        "source": "linkedin"
+      },
+      {
+        "title": "GPA of 8. in Institute of Aeronautical Engineering (JNTUH)",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "His GitHub profile mentions an 8. GPA while studying at the Institute of Aeronautical Engineering (JNTUH). This is a quantitative indicator of his academic performance.",
+        "category": "education",
+        "source": "github"
+      },
+      {
+        "title": "Runner-Up in HackVision 2024",
+        "date": "2024-01-01T00:00:00.000Z",
+        "description": "His GitHub profile highlights his achievement as a Runner-Up in HackVision 2024. This reflects his skills in a competitive coding event.",
+        "category": "achievement",
+        "source": "github"
+      },
+      {
+        "title": "Winner of AeroHack 2025",
+        "date": "2025-01-01T00:00:00.000Z",
+        "description": "His GitHub profile showcases his win at AeroHack 2025. This is a significant achievement, showcasing his technical skills and problem-solving abilities in a competitive environment.",
+        "category": "achievement",
+        "source": "github"
+      },
+      {
+        "title": "Participated in RAISE YOUR HACK - Kanyarasi Propus Track: Cartify",
+        "date": "2025-07-04T00:00:00.000Z",
+        "description": "According to lablab.ai, Surya Ganesh Yadala participated in RAISE YOUR HACK event on July 4, 2025. This shows active engagement with the developer community.",
+        "category": "community",
+        "source": "google"
+      },
+      {
+        "title": "Proficient in React.js",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "His GitHub profile indicates proficiency in React.js. This is a key skill for front-end development, aligning with his Full Stack Developer role.",
+        "category": "certification",
+        "source": "github"
+      },
+      {
+        "title": "Proficient in Next.js",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "His GitHub profile indicates proficiency in Next.js. This framework builds on React.js and is often used for building scalable web applications, which he specializes in.",
+        "category": "certification",
+        "source": "github"
+      },
+      {
+        "title": "Participated in Qloo LLM Hackathon",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "The Qloo LLM Hackathon Devpost page lists YADALA SURYA GANESH as a participant. This participation highlights his interest and engagement in hackathons focused on language models.",
+        "category": "community",
+        "source": "google"
+      },
+      {
+        "title": "Built scalable web applications",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "His GitHub profile states that he specializes in building scalable web applications using Next.js and React.js. This highlights the type of applications he focuses on and the technologies he utilizes to build them.",
+        "category": "project",
+        "source": "github"
+      },
+      {
+        "title": "Maintains an active GitHub profile",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "His GitHub profile shows 27 repositories and 69 stars. This implies active involvement in coding projects and contributions to the open-source community.",
+        "category": "career",
+        "source": "github"
+      },
+      {
+        "title": "HackerRank profile",
+        "date": "2025-10-09T08:54:23.096Z",
+        "description": "The README file on his GitHub lists a HackerRank profile. This demonstrates his continuous learning and skill development through solving coding challenges.",
+        "category": "certification",
+        "source": "github"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T15:10:23.347Z",
+  "updatedAt": "2025-10-09T15:10:23.595Z"
+}

@@ -1,0 +1,44 @@
+{
+  "sessionId": "session_1759909598939_sijce0vh2",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "multi-source",
+        "url": "",
+        "credibility": {
+          "score": 0.8,
+          "factors": [
+            "ai_analysis"
+          ],
+          "verificationStatus": "analyzed"
+        },
+        "lastUpdated": "2025-10-08T07:46:41.993Z",
+        "dataPoints": [
+          "profile_analysis"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "name": "Surya Ganesh Yadala",
+      "location": "Location from search results",
+      "profileImage": null
+    },
+    "professionalInfo": {
+      "currentRole": "Role from search results",
+      "company": "Company from search results"
+    },
+    "achievements": [],
+    "timeline": [
+      {
+        "date": "2025-10-08T07:46:41.993Z",
+        "title": "Profile Analysis for Surya Ganesh Yadala",
+        "description": "AI-analyzed profile data collected from multiple sources",
+        "category": "analysis",
+        "source": "ai_analysis"
+      }
+    ]
+  },
+  "createdAt": "2025-10-08T07:46:38.939Z",
+  "updatedAt": "2025-10-08T07:46:41.993Z"
+}

@@ -1,0 +1,274 @@
+{
+  "sessionId": "session_1760360289725_kpqnoslc4",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "google",
+        "url": "https://www.facebook.com/100089358387824/photos/666125519709388/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.facebook.com/ParulUniversity/posts/turning-lines-of-code-into-a-global-victorywere-thrilled-to-share-that-team-kany/1066067272397936/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/p/DMjoXDDThe0/?hl=en",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "github",
+        "url": "https://github.com/teja-pola",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/100089358387824/posts/the-best-that-png-produces-fresh-from-the-gardens-%EF%B8%8F/567960642859210/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/ParulUniversity/photos/a.475358945854536/1022249194498839/",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://in.linkedin.com/in/dharmatejapola",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "github",
+        "url": "https://github.com/teja-pola/teja-pola",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://marketplace.visualstudio.com/items?itemName=DharmaTeja.youtube-in-vs-code",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:59:18.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "India (Likely, based on Parul University and LinkedIn)",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "Parul University (Student)",
+      "currentRole": "Software Engineer/Developer",
+      "experience": [],
+      "skills": []
+    },
+    "achievements": [
+      {
+        "title": "Congratulated for securing winning position",
+        "date": "2025-07-24",
+        "description": "Congratulated for Securing winning position and getting.",
+        "category": "achievement",
+        "source": "google"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "GitHub Profile: teja-pola",
+        "date": null,
+        "description": "Dharma Teja Pola maintains a GitHub profile under the username 'teja-pola' with 26 repositories, showcasing his coding projects and contributions to open-source initiatives. This profile serves as a portfolio of his technical skills and software development experience.",
+        "category": "personal",
+        "source": "github",
+        "confidence": 0.9
+      },
+      {
+        "title": "LinkedIn Profile: dharmatejapola",
+        "date": null,
+        "description": "Dharma Teja Pola maintains a LinkedIn profile.",
+        "category": "career",
+        "source": "linkedin",
+        "confidence": 0.9
+      },
+      {
+        "title": "Designer and Developer",
+        "date": null,
+        "description": "Dharma Teja Pola describes himself as a Designer and Developer on his GitHub profile, indicating his skills and interests in both design and development aspects of software projects.",
+        "category": "career",
+        "source": "github",
+        "confidence": 0.9
+      },
+      {
+        "title": "Mentioned in a Parul University Facebook Post",
+        "date": "2016-01-05",
+        "description": "Dharma Teja Pola was mentioned as a member of Team Kanyarashi in a Parul University Facebook post. The post mentions Team Kanyarashi without giving the details of the achievements.",
+        "category": "personal",
+        "source": "facebook",
+        "confidence": 0.9
+      },
+      {
+        "title": "Featured in Facebook post about Team Kanyarashi",
+        "date": "2024-12-14",
+        "description": "Dharma Teja Pola was featured as a student from Faculty of Engineering and Technology in a Facebook post highlighting Team Kanyarashi's achievements. The post emphasizes his connection to Parul University.",
+        "category": "personal",
+        "source": "facebook",
+        "confidence": 0.9
+      },
+      {
+        "title": "Identified as a student from the Faculty of Engineering",
+        "date": "2025-04-21",
+        "description": "Dharma Teja Pola is identified as a student from the Faculty of Engineering in a Facebook post.",
+        "category": "education",
+        "source": "facebook",
+        "confidence": 0.9
+      },
+      {
+        "title": "Issued Build a Full Website using WordPress certificate from Coursera",
+        "date": "2025-05",
+        "description": "Dharma Teja Pola was issued Build a Full Website using WordPress certificate from Coursera.",
+        "category": "personal",
+        "source": "linkedin",
+        "confidence": 0.9
+      },
+      {
+        "title": "Published VStube Extension for Visual Studio Code",
+        "date": "2025-06-23",
+        "description": "Dharma Teja developed and published the VStube extension for Visual Studio Code, allowing users to watch YouTube videos directly within the IDE. This project demonstrates his skills in web development and integration with development tools.",
+        "category": "personal",
+        "source": "google",
+        "confidence": 0.9
+      },
+      {
+        "title": "Congratulated for securing winning position",
+        "date": "2025-07-24",
+        "description": "Dharma Teja Pola, as a student from Faculty of Engineering and Technology and part of Team Kanyarashi, was congratulated for securing a winning position.",
+        "category": "achievement",
+        "source": "google",
+        "confidence": 0.9
+      },
+      {
+        "title": "Featured in Parul University Instagram post",
+        "date": "2025-07-25",
+        "description": "Dharma Teja Pola was featured as a member of Team Kanyarashi in an Instagram post by Parul University, highlighting the team's achievements.",
+        "category": "personal",
+        "source": "instagram",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "createdAt": "2025-10-13T12:58:09.727Z",
+  "updatedAt": "2025-10-13T12:59:18.470Z"
+}

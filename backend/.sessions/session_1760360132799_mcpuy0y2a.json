@@ -1,0 +1,202 @@
+{
+  "sessionId": "session_1760360132799_mcpuy0y2a",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steven_Cheung",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-13T12:53:57.055Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Washington, D.C.",
+      "education": [],
+      "languages": [],
+      "profileImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Trump_staff_before_UFC_314_%28Steven_Cheung%29.jpg/330px-Trump_staff_before_UFC_314_%28Steven_Cheung%29.jpg"
+    },
+    "professionalInfo": {
+      "company": "The White House",
+      "currentRole": "Political Advisor",
+      "experience": [],
+      "skills": []
+    },
+    "achievements": [
+      {
+        "title": "Instrumental in Neil Gorsuch's Supreme Court Nomination",
+        "date": "Unknown",
+        "description": "Cheung played a crucial role in ensuring Neil Gorsuch's successful nomination to the Supreme Court.",
+        "category": "achievement",
+        "source": "wikipedia"
+      },
+      {
+        "title": "Instrumental in Passage of the Tax Cuts and Jobs Act",
+        "date": "Unknown",
+        "description": "Cheung also contributed to the passage of the Tax Cuts and Jobs Act, a major legislative achievement of the Trump administration.",
+        "category": "achievement",
+        "source": "wikipedia"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1982-06-23T00:00:00.000Z",
+        "title": "Steven Cheung Born",
+        "description": "Steven Cheung's birth on June 23, 1982, in the United States set the stage for his future involvement in American politics. This event is fundamental to understanding the timeline of his life and career, as it marks the starting point from which all subsequent events unfold. His birth is a foundational element of his biographical narrative, indicating his nationality and the initial circumstances of his life.",
+        "category": "birth",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2025-10-13T12:53:57.062Z",
+        "title": "Attended California State University, Sacramento",
+        "description": "Steven Cheung attended California State University, Sacramento, signaling his intention to pursue higher education. While the exact dates of his attendance are unknown, this period exposed him to academic disciplines and potentially fostered an interest in politics. This experience, although incomplete in terms of degree attainment, likely influenced his future career choices and provided him with foundational knowledge.",
+        "category": "education",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2025-10-13T12:53:57.063Z",
+        "title": "Communications and Speechwriting Internship for Governor Arnold Schwarzenegger",
+        "description": "During his time in college, Steven Cheung gained practical experience by interning for California Governor Arnold Schwarzenegger. This role involved communications and speechwriting, providing him with valuable insights into the workings of political communication. This internship served as his entry point into the political arena and likely helped him develop essential skills for his future career.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2008-01-01T00:00:00.000Z",
+        "title": "Worked on John McCain's Presidential Campaign",
+        "description": "In 2008, Steven Cheung worked on Arizona Senator John McCain's presidential campaign, gaining further experience in the field of political campaigning. His specific role in the campaign is unspecified, but it likely involved communications or related tasks. This experience broadened his understanding of presidential campaigns and allowed him to network with other political professionals.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2010-01-01T00:00:00.000Z",
+        "title": "Worked on Steve Poizner's California Gubernatorial Campaign",
+        "description": "Steven Cheung expanded his campaign experience by working on Steve Poizner's campaign in the 2010 California gubernatorial election. This campaign allowed him to hone his skills in communications and strategy at the state level. This campaign provided another experience in a high-profile political race.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2010-01-01T00:00:00.000Z",
+        "title": "Worked on Sharron Angle's Nevada Senate Campaign",
+        "description": "In 2010, Steven Cheung joined Sharron Angle's campaign for the United States Senate in Nevada. This experience exposed him to a different political environment and the challenges of a Senate race. This role likely involved communication and campaign strategy specific to the Nevada political landscape.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2012-01-01T00:00:00.000Z",
+        "title": "Worked on David Dewhurst's Texas Senate Campaign",
+        "description": "Steven Cheung further diversified his campaign experience by working on Texas Lieutenant Governor David Dewhurst's 2012 campaign for the United States Senate. This involvement allowed him to understand the nuances of a Texas Senate race and contribute to a high-stakes political contest. This solidified his reputation as a versatile political operative with experience across various states and political landscapes.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2016-07-01T00:00:00.000Z",
+        "title": "Joined Donald Trump's 2016 Presidential Campaign",
+        "description": "In July 2016, Steven Cheung joined Donald Trump's presidential campaign, a pivotal moment in his career. This move positioned him within a high-profile and ultimately successful campaign, significantly raising his profile in the political arena. His specific role at that time is not detailed, but it contributed to the campaign's overall communications strategy.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2025-10-13T12:53:57.063Z",
+        "title": "Served as White House Assistant Communications Director",
+        "description": "During Donald Trump's first presidency, Steven Cheung held the position of White House Assistant Communications Director. This role provided him with significant experience in government communications at the highest level. Specific responsibilities would have included assisting in the development and dissemination of the administration's message, and coordinating communication efforts across various government agencies.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2025-10-13T12:53:57.063Z",
+        "title": "Served as Director of Strategic Response in the White House",
+        "description": "Later in Trump's first presidency, Steven Cheung took on the role of Director of Strategic Response in the White House. This role involved developing and implementing strategies to manage and respond to emerging crises or challenges facing the administration. His responsibility was to craft effective communication strategies to mitigate potential damage and maintain public confidence.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2025-10-13T12:53:57.063Z",
+        "title": "Instrumental in Neil Gorsuch's Supreme Court Nomination",
+        "description": "Steven Cheung was reportedly instrumental in ensuring the nomination of Neil Gorsuch to the Supreme Court. His contribution to this nomination likely involved strategic communication and messaging efforts to garner support from the public and key political figures. This achievement showcases his skill in navigating complex political processes and contributing to significant policy outcomes.",
+        "category": "achievement",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2025-10-13T12:53:57.063Z",
+        "title": "Instrumental in Passage of the Tax Cuts and Jobs Act",
+        "description": "Steven Cheung played a role in the passage of the Tax Cuts and Jobs Act, a significant piece of legislation during the Trump administration. His contribution likely involved strategic communication and efforts to garner support for the bill among various stakeholders. This achievement demonstrates his effectiveness in influencing policy outcomes through his communications expertise.",
+        "category": "achievement",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2018-06-01T00:00:00.000Z",
+        "title": "Fired by John F. Kelly Amid Staff Changes",
+        "description": "In June 2018, Steven Cheung was fired by John F. Kelly, who was then the White House Chief of Staff, during a period of broader staff changes. The specific reasons for his termination are not provided, but it likely reflected a shift in communication strategies or personnel preferences within the administration. This event marked the end of his initial tenure in the White House.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2025-10-13T12:53:57.063Z",
+        "title": "Consulted for Trump's 2020 Presidential Campaign",
+        "description": "Following his departure from the White House, Steven Cheung consulted for several political campaigns, including Donald Trump's 2020 presidential campaign. Consulting roles typically involve providing strategic advice and expertise on communication, messaging, and campaign management. This engagement suggests that his skills and experience were valued despite his earlier departure from the White House staff.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2021-01-01T00:00:00.000Z",
+        "title": "Consulted for Caitlyn Jenner's California Gubernatorial Recall Election Campaign",
+        "description": "Steven Cheung further diversified his consulting work by advising Caitlyn Jenner's campaign during the 2021 California gubernatorial recall election. This campaign presented unique challenges, given Jenner's status as a celebrity and newcomer to politics. Cheung's role involved crafting a message and strategy to appeal to California voters.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2022-09-01T00:00:00.000Z",
+        "title": "Began Leading Communications for MAGA Inc.",
+        "description": "In September 2022, Steven Cheung took on the role of leading communications for MAGA Inc., a super PAC supporting Donald Trump's political activities. This position involved directing the communication strategy and messaging for the PAC, influencing public perception and supporting fundraising efforts. This was a significant role in the lead-up to the 2024 election cycle.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2025-10-13T12:53:57.064Z",
+        "title": "Became Director of Communications for Trump's 2024 Presidential Campaign",
+        "description": "Prior to November 2024, Steven Cheung was appointed as the Director of Communications for Donald Trump's 2024 presidential campaign. This was a pivotal role, responsible for shaping and disseminating the campaign's message to the public. This elevated his position within the Trump political ecosystem, indicating significant trust and confidence in his communication expertise.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      },
+      {
+        "date": "2024-11-01T00:00:00.000Z",
+        "title": "Named White House Communications Director",
+        "description": "In November 2024, following Donald Trump's presumed election victory, Steven Cheung was named as the White House Communications Director. This appointment represented the culmination of his career in political communications, placing him in a highly visible and influential position within the administration. He is responsible for overseeing all aspects of White House communications.",
+        "category": "career",
+        "source": "wikipedia",
+        "confidence": 0.5
+      }
+    ]
+  },
+  "createdAt": "2025-10-13T12:55:32.801Z",
+  "updatedAt": "2025-10-13T12:55:33.515Z"
+}

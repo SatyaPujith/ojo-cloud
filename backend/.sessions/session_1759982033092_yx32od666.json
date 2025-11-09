@@ -1,0 +1,129 @@
+{
+  "sessionId": "session_1759982033092_yx32od666",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://in.linkedin.com/in/botukusatyapujith",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T03:55:34.997Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.iare.ac.in/?q=pages/student-council-members",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T03:55:34.997Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.scribd.com/document/742383690/Tseamcet-2023-Allotment-List-Totsche",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T03:55:34.997Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Hyderabad, India (likely)",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "INSTITUTE OF AERONAUTICAL ENGINEERING",
+      "currentRole": "Full Stack Developer",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [],
+    "timeline": [
+      {
+        "title": "CSI Student Member",
+        "date": null,
+        "description": "Botuku Satya Pujith joined the Computer Society of India (CSI) as a student member, indicating an interest in computer science and related fields.",
+        "category": "community",
+        "source": "linkedin"
+      },
+      {
+        "title": "Full Stack Developer",
+        "date": null,
+        "description": "Botuku Satya Pujith identifies as a Full Stack Developer, indicating expertise in both front-end and back-end web development.",
+        "category": "career",
+        "source": "linkedin"
+      },
+      {
+        "title": "Exploring AI-Driven Solutions",
+        "date": null,
+        "description": "Botuku Satya Pujith is actively exploring AI-Driven Solutions, showing his interest and involvement in artificial intelligence.",
+        "category": "project",
+        "source": "linkedin"
+      },
+      {
+        "title": "Student at INSTITUTE OF AERONAUTICAL ENGINEERING",
+        "date": null,
+        "description": "Botuku Satya Pujith is enrolled at the INSTITUTE OF AERONAUTICAL ENGINEERING.",
+        "category": "education",
+        "source": "linkedin"
+      },
+      {
+        "title": "II Year CSE (DS) Student",
+        "date": null,
+        "description": "Botuku Satya Pujith is in his second year of Computer Science and Engineering (Data Science) program.",
+        "category": "education",
+        "source": "google"
+      },
+      {
+        "title": "Student Council Member",
+        "date": null,
+        "description": "Botuku Satya Pujith is a member of the Student Council, indicating involvement in student governance and activities.",
+        "category": "community",
+        "source": "google"
+      },
+      {
+        "title": "Institute of Aeronautical Engineering",
+        "date": null,
+        "description": "Document indicates admission to the IARE.",
+        "category": "education",
+        "source": "google"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T03:53:53.094Z",
+  "updatedAt": "2025-10-09T03:55:34.997Z"
+}

@@ -1,0 +1,115 @@
+{
+  "sessionId": "session_1759998461189_pnmdn8sj0",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://in.linkedin.com/in/botukusatyapujith",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:30:19.511Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.iare.ac.in/?q=pages/student-council-members",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:30:19.511Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.scribd.com/document/742383690/Tseamcet-2023-Allotment-List-Totsche",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:30:19.511Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Hyderabad (likely)",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "Institute of Aeronautical Engineering",
+      "currentRole": "Student / Full Stack Developer",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [],
+    "timeline": [
+      {
+        "title": "Student at INSTITUTE OF AERONAUTICAL ENGINEERING",
+        "date": "Unknown",
+        "description": "The LinkedIn profile of Botuku Satya Pujith mentions their affiliation with the Institute of Aeronautical Engineering. The profile also mentions that they are a CSI Student Member.",
+        "category": "education",
+        "source": "linkedin"
+      },
+      {
+        "title": "II Year CSE (DS) Student",
+        "date": "Unknown",
+        "description": "The IARE website lists Botuku Satya Pujith as a II Year CSE (DS) student with student ID 23951A67J0.",
+        "category": "education",
+        "source": "google"
+      },
+      {
+        "title": "Allotment at IARE",
+        "date": "2023",
+        "description": "The TSEAMCET-2023 Allotment List indicates that Botuku Satya Pujith received an allotment through TSEAMCET with rank 7868 and ID 2323R05060 to IARE for Computer Science and Design (CSD) program.",
+        "category": "education",
+        "source": "google"
+      },
+      {
+        "title": "Full Stack Developer",
+        "date": "Unknown",
+        "description": "The LinkedIn profile indicates that Botuku Satya Pujith identifies as a Full Stack Developer.",
+        "category": "career",
+        "source": "linkedin"
+      },
+      {
+        "title": "Exploring AI-Driven Solutions",
+        "date": "Unknown",
+        "description": "The LinkedIn profile indicates that Botuku Satya Pujith is exploring AI-Driven Solutions.",
+        "category": "project",
+        "source": "linkedin"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T08:27:41.190Z",
+  "updatedAt": "2025-10-09T08:30:19.992Z"
+}

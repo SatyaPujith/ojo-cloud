@@ -1,0 +1,51 @@
+{
+  "sessionId": "session_1759982815214_2tambbq0s",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/pub/dir/Soora/+",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T04:07:49.765Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Hyderabad",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "INSTITUTE OF AERONAUTICAL ENGINEERING",
+      "currentRole": "Student",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [],
+    "timeline": [
+      {
+        "title": "Student at INSTITUTE OF AERONAUTICAL ENGINEERING",
+        "date": "Unknown",
+        "description": "Soora Siddharth is enrolled as a student at the INSTITUTE OF AERONAUTICAL ENGINEERING. The specific program and year of study are not mentioned in the source, but it is his primary affiliation as per his LinkedIn profile preview.",
+        "category": "education",
+        "source": "linkedin"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T04:06:55.214Z",
+  "updatedAt": "2025-10-09T04:07:49.765Z"
+}

@@ -1,0 +1,197 @@
+{
+  "sessionId": "session_1759982191389_46deeozaj",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "github",
+        "url": "https://github.com/surya4419",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T03:57:33.338Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://in.linkedin.com/in/surya-ganesh-yadala",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T03:57:33.338Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://lablab.ai/event/raise-your-hack/kanyarasi-propus-track/cartify",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T03:57:33.338Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://qloo-hackathon.devpost.com/project-gallery",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T03:57:33.338Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Hyderabad",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "Accord Project (Likely related to hackathon projects)",
+      "currentRole": "Full-Stack Developer",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [
+      {
+        "title": "Runner-Up - HackVision 2024",
+        "date": "2024",
+        "description": "Achieved second place at HackVision 2024.",
+        "category": "achievement",
+        "source": "github"
+      },
+      {
+        "title": "Winner - AeroHack 2025",
+        "date": "2025",
+        "description": "Won first place at AeroHack 2025.",
+        "category": "achievement",
+        "source": "github"
+      },
+      {
+        "title": "International Hackathon Winner (x2)",
+        "date": "Unknown",
+        "description": "Won two International Hackathons.",
+        "category": "achievement",
+        "source": "linkedin"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "Student at Institute of Aeronautical Engineering (JNTUH)",
+        "date": "Unknown",
+        "description": "Surya Ganesh Yadala is currently pursuing his education at the Institute of Aeronautical Engineering, part of Jawaharlal Nehru Technological University, Hyderabad (JNTUH). This education forms the foundation for his skills in software development and participation in related events.",
+        "category": "education",
+        "source": "linkedin"
+      },
+      {
+        "title": "Exploring AI & Automation",
+        "date": "Unknown",
+        "description": "Surya Ganesh Yadala is actively exploring the fields of AI and automation, likely through personal projects, coursework, or participation in hackathons focused on these areas. This exploration complements his full-stack development skills.",
+        "category": "personal",
+        "source": "linkedin"
+      },
+      {
+        "title": "Full Stack Developer",
+        "date": "Unknown",
+        "description": "Surya Ganesh Yadala is a full-stack developer specializing in creating scalable web applications, and using Next.js and React.js.",
+        "category": "career",
+        "source": "github"
+      },
+      {
+        "title": "LinkedIn Profile Created",
+        "date": "Unknown",
+        "description": "Surya Ganesh Yadala established a professional presence on LinkedIn to connect with other professionals, showcase his skills, and explore career opportunities. The profile highlights his interests in AI & Automation and his experience as a Full Stack Developer.",
+        "category": "milestone",
+        "source": "linkedin"
+      },
+      {
+        "title": "GitHub Profile Created",
+        "date": "Unknown",
+        "description": "Surya Ganesh Yadala established a GitHub profile to showcase his software development projects, collaborate with other developers, and contribute to open-source projects. This profile provides a platform to demonstrate his skills and expertise in building scalable web applications.",
+        "category": "milestone",
+        "source": "github"
+      },
+      {
+        "title": "Runner-Up - HackVision 2024",
+        "date": "2024",
+        "description": "Surya Ganesh Yadala was a runner-up at HackVision 2024, demonstrating strong problem-solving skills and teamwork in a competitive environment. This achievement highlights his aptitude for innovation and his ability to create effective solutions under pressure.",
+        "category": "achievement",
+        "source": "github"
+      },
+      {
+        "title": "Winner - AeroHack 2025",
+        "date": "2025",
+        "description": "Surya Ganesh Yadala achieved first place at AeroHack 2025. The AeroHack win likely involved the development of an innovative solution within the aerospace domain, further demonstrating his technical skills and ability to apply them effectively.",
+        "category": "achievement",
+        "source": "github"
+      },
+      {
+        "title": "Participated in Agentic AI Hackathon with IBM",
+        "date": "2025",
+        "description": "Surya Ganesh Yadala participated in the Agentic AI Hackathon with IBM, showcased at LabLab. This participation suggests his interest and skills in developing AI agents and applying them to various problem domains.",
+        "category": "project",
+        "source": "google"
+      },
+      {
+        "title": "Participated in RAISE YOUR HACK with Cartify",
+        "date": "2025-07-04",
+        "description": "Surya Ganesh Yadala participated in the RAISE YOUR HACK event on July 4, 2025, contributing to the development of Cartify, an AI application. This participation demonstrates his active involvement in the AI community and his ability to collaborate on innovative projects.",
+        "category": "project",
+        "source": "google"
+      },
+      {
+        "title": "Participated in Qloo LLM Hackathon",
+        "date": "2879",
+        "description": "Surya Ganesh Yadala participated in the Qloo LLM Hackathon, collaborating with Dharma Teja on a project called Alloy. This participation likely involved leveraging large language models to solve a specific problem within the domain of cultural due diligence, reflecting his skills in natural language processing and data analysis.",
+        "category": "project",
+        "source": "google"
+      },
+      {
+        "title": "International Hackathon Winner (x2)",
+        "date": "Unknown",
+        "description": "Surya Ganesh Yadala's LinkedIn profile mentions him being a \"2x International Hackathon Winner.\" One of these victories is known to be AeroHack 2025. These wins highlight his strong problem-solving abilities, technical expertise, and teamwork skills in competitive environments.",
+        "category": "achievement",
+        "source": "linkedin"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T03:56:31.390Z",
+  "updatedAt": "2025-10-09T03:57:33.338Z"
+}

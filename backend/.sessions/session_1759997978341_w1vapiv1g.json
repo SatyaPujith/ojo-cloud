@@ -1,0 +1,69 @@
+{
+  "sessionId": "session_1759997978341_w1vapiv1g",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "google",
+        "url": "https://www.iare.ac.in/?q=cse-data-science/ms-sumangala-pujari",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:18:52.101Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      },
+      {
+        "platform": "google",
+        "url": "https://www.iare.ac.in/?q=departmentlist/116",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-10-09T08:18:52.101Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "location": "Hyderabad",
+      "education": [],
+      "languages": []
+    },
+    "professionalInfo": {
+      "company": "Institute of Aeronautical Engineering (IARE)",
+      "currentRole": "Assistant Professor",
+      "experience": [],
+      "skills": [],
+      "certifications": [],
+      "projects": []
+    },
+    "achievements": [],
+    "timeline": [
+      {
+        "title": "Joined IARE as Assistant Professor",
+        "date": "2025-10-09T08:18:52.102Z",
+        "description": "Sumangala Pujari joined the Institute of Aeronautical Engineering (IARE) as an Assistant Professor in the CSE Data Science department. Her Faculty ID is IARE11122. She possesses an M.Tech degree.",
+        "category": "career",
+        "source": "google"
+      }
+    ]
+  },
+  "createdAt": "2025-10-09T08:19:38.341Z",
+  "updatedAt": "2025-10-09T08:19:38.713Z"
+}

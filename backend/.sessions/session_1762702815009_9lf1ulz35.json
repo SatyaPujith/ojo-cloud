@@ -1,0 +1,40 @@
+{
+  "sessionId": "session_1762702815009_9lf1ulz35",
+  "status": "completed",
+  "result": {
+    "sources": [
+      {
+        "platform": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk",
+        "credibility": {
+          "score": 0.9,
+          "factors": [
+            "Wikipedia verified",
+            "AI analyzed"
+          ],
+          "verificationStatus": "verified"
+        },
+        "lastUpdated": "2025-11-09T15:40:31.402Z",
+        "dataPoints": [
+          "biography",
+          "timeline",
+          "achievements"
+        ]
+      }
+    ],
+    "personalInfo": {
+      "education": [],
+      "languages": [],
+      "profileImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg/330px-Elon_Musk_-_54820081119_%28cropped%29.jpg"
+    },
+    "professionalInfo": {
+      "currentRole": "Unknown",
+      "experience": [],
+      "skills": []
+    },
+    "achievements": [],
+    "timeline": []
+  },
+  "createdAt": "2025-11-09T15:40:15.012Z",
+  "updatedAt": "2025-11-09T15:40:31.409Z"
+}
