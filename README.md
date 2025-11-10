@@ -1,222 +1,300 @@
-# OJO - People Insights Platform
+# 🎯 Ojo - Wikipedia for Everyone's Journey
 
-A comprehensive people insights platform that aggregates data from multiple sources including Wikipedia, Google Search, and social media platforms to create detailed profiles with timeline events.
+> **Ojo** *(Spanish for "eye")* - See beyond who someone is today, discover how they got there.
 
-## Features
+## 🚀 The Problem We're Solving
 
-- 🔍 **Multi-Source Data Aggregation**: Collects data from Wikipedia, Google Search, and various social platforms
-- 🤖 **AI-Powered Analysis**: Uses Google Gemini AI to analyze and unify data from multiple sources
-- 📊 **Timeline Generation**: Creates comprehensive timelines of events from aggregated data
-- 🔄 **Smart Caching**: 15-day Elasticsearch cache for faster subsequent searches
-- 🌐 **RESTful API**: Clean API architecture with session-based progress tracking
-- 🎨 **Modern UI**: React-based frontend with Vite for fast development
+**Wikipedia is great, but...**
+- **Limited Scope**: Only covers the globally famous
+- **Static Snapshots**: Shows who someone *is*, not *how they became* that person
+- **Missing Journeys**: No insight into the exact steps, education, jobs, and turning points
 
-## Architecture
+**Ojo changes this.**
 
-### Backend (Next.js)
-- **Framework**: Next.js 15 with App Router
-- **AI**: Google Gemini 2.0 Flash for data analysis
-- **Search**: Google Custom Search API
-- **Cache**: Elasticsearch for 15-day data persistence
-- **APIs**: RESTful endpoints with session-based progress tracking
+## ✨ What is Ojo?
+
+Ojo is **Wikipedia for everyone** - from Sundar Pichai to your local entrepreneur. We don't just tell you *who* someone is, we show you *their complete journey* - mapped out in a beautiful, structured timeline.
+
+**Search any name** and discover:
+- 📚 Educational background and key certifications
+- 💼 Career progression with exact roles and companies
+- 🏗️ Projects and achievements over time
+- 🎯 Critical turning points and decisions
+- 🔗 Social profiles and contributions across platforms
+
+## 🌟 Key Features
+
+### 🔍 Multi-Source Intelligence
+- **Google Search API** - Web presence and comprehensive search results
+- **Wikipedia Integration** - Structured biographical data and timelines
+- **Gemini AI** - Intelligent data synthesis and timeline generation
+- **Elasticsearch** - Fast caching and search optimization (15-day cache)
+
+### 📊 Interactive Timeline Visualization
+- **Chronological Journey** - See the exact path someone took
+- **Milestone Markers** - Key achievements and turning points
+- **Rich Media Support** - Images, links, and detailed descriptions
+- **Responsive Design** - Works perfectly on all devices
+
+### 🎯 Universal Accessibility
+- **For Anyone** - From global celebrities to notable figures
+- **Inspiration Engine** - Learn from others' paths and strategies
+- **Fast Results** - Cached data for instant retrieval
+
+## 🛠️ Tech Stack
 
 ### Frontend (React + Vite)
-- **Framework**: React 18 with TypeScript
-- **Build Tool**: Vite 6
-- **UI Components**: Radix UI primitives
-- **Styling**: Tailwind CSS
+- **React 18** with TypeScript
+- **Vite 6** for lightning-fast development
+- **Tailwind CSS** for beautiful, responsive design
+- **Radix UI Components** for accessible, modern UI
+- **Deployed on Google Cloud Run**
 
-## Prerequisites
+### Backend (Next.js)
+- **Next.js 15** with App Router
+- **Gemini 2.0 Flash** for AI-powered timeline generation
+- **Google Search API** for comprehensive web data
+- **Elasticsearch** for intelligent caching
+- **Deployed on Google Cloud Run**
 
-- Node.js 20 or higher
-- Google Cloud account (for deployment)
-- API Keys:
-  - Google Gemini API key
-  - Google Custom Search API key and Engine ID
-  - Elasticsearch instance (optional, for caching)
+## 🚀 Quick Start
 
-## Local Development Setup
+### Prerequisites
+- Node.js 20+
+- Google Cloud account
+- Gemini API key
+- Google Search API key
+- Elasticsearch instance (optional, for caching)
 
-### 1. Clone the repository
-
+### 1. Clone the Repository
 ```bash
-git clone <your-repo-url>
-cd ojo-updated-main
+git clone https://github.com/your-username/ojo.git
+cd ojo
 ```
 
 ### 2. Backend Setup
-
 ```bash
 cd backend
 npm install --legacy-peer-deps
 
-# Copy environment file and configure
+# Copy environment template
 cp .env.example .env
-# Edit .env with your API keys
-```
 
-**Required environment variables:**
-- `GEMINI_API_KEY`: Your Google Gemini API key
-- `GOOGLE_SEARCH_API_KEY`: Google Custom Search API key
-- `GOOGLE_SEARCH_ENGINE_ID`: Google Custom Search Engine ID
-- `ELASTICSEARCH_NODE`: Elasticsearch URL (optional)
-- `ELASTICSEARCH_API_KEY`: Elasticsearch API key (optional)
-
-```bash
-# Start backend development server
+# Edit .env with your keys (see Environment Variables section)
 npm run dev
 ```
 
-Backend will run on `http://localhost:3000`
-
 ### 3. Frontend Setup
-
 ```bash
 cd frontend
 npm install
 
-# Copy environment file and configure
+# Copy environment template
 cp .env.example .env
-# Edit .env with your backend URL
-```
 
-```bash
-# Start frontend development server
+# Edit .env with backend URL
 npm run dev
 ```
 
-Frontend will run on `http://localhost:5173`
-
-## Deployment to Google Cloud Run
-
-### Prerequisites
-- Google Cloud SDK installed and configured
-- Docker installed (for local testing)
-- Google Cloud project with billing enabled
-
-### 1. Deploy Backend
-
-```bash
-# Copy and configure deployment script
-cp deploy-backend.example.ps1 deploy-backend.ps1
-# Edit deploy-backend.ps1 with your project details
-
-# Run deployment
-.\deploy-backend.ps1
-```
-
-### 2. Set Environment Variables
-
-```bash
-# Copy and configure environment script
-cp set-cloud-run-env.example.ps1 set-cloud-run-env.ps1
-# Edit with your API keys
-
-# Apply environment variables
-.\set-cloud-run-env.ps1
-```
-
-### 3. Deploy Frontend
-
-```bash
-# Copy and configure deployment script
-cp deploy-frontend.example.ps1 deploy-frontend.ps1
-# Edit with your backend URL
-
-# Run deployment
-.\deploy-frontend.ps1
-```
-
-## API Endpoints
-
-### Search & Data Fetching
-- `POST /api/fetch/person-data` - Start person data aggregation
-- `GET /api/fetch/person-data?sessionId={id}` - Get progress/results
-
-### Testing
-- `GET /api/test-gemini-ai` - Test Gemini AI integration
-- `GET /api/health` - Health check endpoint
-
-### Elasticsearch
-- `POST /api/elasticsearch/init` - Initialize Elasticsearch index
-- `POST /api/elasticsearch/cleanup` - Clean expired records
-
-## Project Structure
-
-```
-.
-├── backend/
-│   ├── app/
-│   │   ├── api/              # API routes
-│   │   └── profile/          # Profile pages
-│   ├── lib/                  # Core libraries
-│   │   ├── gemini-ai-service.ts
-│   │   ├── data-aggregation-orchestrator.ts
-│   │   ├── elasticsearch-service.ts
-│   │   └── ...
-│   ├── Dockerfile
-│   └── package.json
-├── frontend/
-│   ├── src/
-│   │   ├── components/       # React components
-│   │   ├── utils/            # Utilities
-│   │   └── App.tsx
-│   ├── Dockerfile
-│   └── package.json
-└── README.md
-```
-
-## Environment Variables
+## 🔑 Environment Variables
 
 ### Backend (.env)
-```env
+```bash
+# Gemini AI Configuration
 GEMINI_API_KEY=your-gemini-api-key
+
+# Google Search API
 GOOGLE_SEARCH_API_KEY=your-google-search-api-key
 GOOGLE_SEARCH_ENGINE_ID=your-search-engine-id
+
+# Elasticsearch (Optional - for caching)
 ELASTICSEARCH_NODE=https://your-elasticsearch-url:443
 ELASTICSEARCH_API_KEY=your-elasticsearch-api-key
-DEMO_MODE=true
+
+# Optional: Social Media APIs
+FACEBOOK_APP_ID=your-facebook-app-id
+FACEBOOK_APP_SECRET=your-facebook-app-secret
+LINKEDIN_CLIENT_ID=your-linkedin-client-id
+LINKEDIN_CLIENT_SECRET=your-linkedin-client-secret
+YOUTUBE_API_KEY=your-youtube-api-key
 ```
 
 ### Frontend (.env)
-```env
+```bash
+# API Configuration
 VITE_API_URL=http://localhost:3000/api
 ```
 
-## Security Notes
+## 📁 Project Structure
 
-- Never commit `.env` files to version control
-- Use example files (`.env.example`) for documentation
-- Store sensitive credentials in Google Cloud Secret Manager for production
-- All deployment scripts with credentials are gitignored
+```
+ojo/
+├── backend/                    # Next.js API server
+│   ├── app/
+│   │   ├── api/               # API routes
+│   │   │   ├── fetch/         # Person data fetching
+│   │   │   ├── search/        # Search endpoints
+│   │   │   └── elasticsearch/ # Cache management
+│   │   └── profile/           # Profile pages
+│   ├── lib/                   # Core services
+│   │   ├── gemini-ai-service.ts
+│   │   ├── google-search-api.ts
+│   │   ├── elasticsearch-service.ts
+│   │   └── data-aggregation-orchestrator.ts
+│   ├── Dockerfile             # Docker configuration
+│   └── middleware.ts          # CORS and security
+│
+├── frontend/                  # React Vite application
+│   ├── src/
+│   │   ├── components/        # React components
+│   │   ├── utils/            # Helper functions
+│   │   └── App.tsx           # Main application
+│   ├── Dockerfile            # Docker configuration
+│   └── vite.config.ts        # Vite configuration
+│
+├── deploy-backend.ps1        # Backend deployment script
+├── deploy-frontend.ps1       # Frontend deployment script
+└── README.md                 # This file
+```
 
-## Troubleshooting
+## 🌐 Deployment to Google Cloud Run
 
-### Gemini API 403 Error
-- Ensure your API key has access to `gemini-2.0-flash` model
-- Check that the Generative Language API is enabled in Google Cloud Console
+### Prerequisites
+- Google Cloud SDK installed
+- Google Cloud project created
+- Docker installed (for local testing)
 
-### CORS Issues
-- Backend middleware is configured for CORS
-- Ensure `Access-Control-Expose-Headers` includes `X-Session-Id`
+### Backend Deployment
 
-### Elasticsearch Connection Issues
-- Verify Elasticsearch URL and API key
-- Check network connectivity
-- Elasticsearch is optional; app works without it (no caching)
+1. **Set your project ID**:
+```bash
+gcloud config set project YOUR_PROJECT_ID
+```
 
-## Contributing
+2. **Deploy using the script**:
+```powershell
+# Windows PowerShell
+.\deploy-backend.ps1
+```
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
+Or manually:
+```bash
+# Build and push Docker image
+gcloud builds submit --tag gcr.io/YOUR_PROJECT_ID/ojo-backend ./backend
 
-## License
+# Deploy to Cloud Run
+gcloud run deploy ojo-backend \
+  --image gcr.io/YOUR_PROJECT_ID/ojo-backend \
+  --platform managed \
+  --region us-central1 \
+  --allow-unauthenticated \
+  --port 8080 \
+  --set-env-vars="GEMINI_API_KEY=your-key,GOOGLE_SEARCH_API_KEY=your-key,..."
+```
 
-[Your License Here]
+3. **Set environment variables**:
+```powershell
+# Use the provided script
+.\set-cloud-run-env.ps1
+```
 
-## Support
+### Frontend Deployment
 
-For issues and questions, please open an issue on GitHub.
+1. **Update frontend .env** with your backend URL:
+```bash
+VITE_API_URL=https://your-backend-url.run.app/api
+```
+
+2. **Deploy using the script**:
+```powershell
+# Windows PowerShell
+.\deploy-frontend.ps1
+```
+
+Or manually:
+```bash
+# Build and push Docker image
+gcloud builds submit --tag gcr.io/YOUR_PROJECT_ID/ojo-frontend ./frontend
+
+# Deploy to Cloud Run
+gcloud run deploy ojo-frontend \
+  --image gcr.io/YOUR_PROJECT_ID/ojo-frontend \
+  --platform managed \
+  --region us-central1 \
+  --allow-unauthenticated \
+  --port 8080
+```
+
+### Important Notes
+
+- **CORS Configuration**: The backend middleware is configured to allow cross-origin requests
+- **Session Management**: Sessions are stored in-memory and file-based storage
+- **Caching**: Elasticsearch provides 15-day caching for faster subsequent searches
+- **API Keys**: Never commit real API keys to version control
+
+## 🔍 How It Works
+
+### Search Flow
+
+1. **User searches for a person** → Frontend sends request to backend
+2. **Backend creates session** → Returns session ID to track progress
+3. **Data aggregation starts**:
+   - Google Search API fetches web results
+   - Wikipedia data is extracted and parsed
+   - Gemini AI synthesizes information into structured timeline
+4. **Frontend polls for progress** → Shows real-time updates
+5. **Results displayed** → Interactive timeline with all events
+6. **Data cached** → Stored in Elasticsearch for 15 days
+
+### Key Components
+
+- **DataAggregationOrchestrator**: Coordinates all data sources
+- **GeminiAIService**: Processes and structures timeline data
+- **GoogleSearchAPIService**: Fetches comprehensive web results
+- **ElasticsearchService**: Manages caching and fast retrieval
+- **SessionStorage**: Tracks search progress and results
+
+## 🛡️ Privacy & Ethics
+
+- **Public Data Only**: Aggregates only publicly available information
+- **Transparent Sources**: Shows where each piece of information comes from
+- **No Personal Storage**: Data is cached temporarily (15 days) for performance
+- **Respects Boundaries**: Only processes publicly accessible profiles
+
+## 📈 Roadmap
+
+### Current Features ✅
+- [x] Multi-source data aggregation
+- [x] Interactive timeline visualization
+- [x] Google Search integration
+- [x] Wikipedia data extraction
+- [x] Gemini AI timeline generation
+- [x] Elasticsearch caching
+- [x] Responsive design
+- [x] Google Cloud Run deployment
+
+### Future Enhancements
+- [ ] Real-time social media integration
+- [ ] User authentication and saved searches
+- [ ] Advanced filtering and sorting
+- [ ] Export timeline as PDF
+- [ ] Mobile app
+- [ ] API for third-party integrations
+
+## 📄 License
+
+MIT License - see [LICENSE](LICENSE) file for details.
+
+---
+
+## 🌟 The Vision
+
+**Ojo isn't just a tool** - it's a movement to democratize the understanding of human potential. By making every journey visible and learnable, we inspire the next generation of innovators, leaders, and changemakers.
+
+Because **knowing where someone is today is useful**, but **knowing how they reached there is inspiring**.
+
+---
+
+**Live Demo**: [https://ojo-frontend-347356418076.us-central1.run.app](https://ojo-frontend-347356418076.us-central1.run.app)
+
+*Built with ❤️ for everyone who's ever wondered "How did they get there?"*
